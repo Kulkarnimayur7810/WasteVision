@@ -1,0 +1,4 @@
+[2026-12-07 10:01:31] WARNING wastevision.dataset_exporter: Export blocked (verified_eval): Inclusion criteria not satisfied: human-verified validation/test sets are insufficient.
+[2026-12-07 10:01:31] WARNING wastevision: Export gated (not created): Inclusion criteria not satisfied: human-verified validation/test sets are insufficient.
+[2026-12-07 10:52:12] INFO wastevision.dataset_exporter: YOLO26 export (pseudo_pass_split) complete: {'train': 6914, 'val': 1481, 'test': 1481}
+[2026-12-07 10:52:12] INFO wastevision: Export succeeded: {'train': 6914, 'val': 1481, 'test': 1481}

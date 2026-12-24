@@ -1,0 +1,5 @@
+[2026-12-07 10:01:01] INFO wastevision.annotation_validator: Annotation validation: PASS=10293, REVIEW=3162, FAIL=1, UNLABELLED=4608, instances=37429
+[2026-12-07 10:01:02] INFO wastevision.class_analyzer: Class imbalance ratio: 18.48x (labelled images), 72.55x (polygons); underrepresented=['Battery', 'Biological', 'Medical', 'Trash']
+[2026-12-07 10:01:04] INFO wastevision.small_object_analyzer: Small-object analysis (@640px): small=1129, medium=11148, large=25152 (total=37429)
+[2026-12-07 10:01:05] INFO wastevision.quality_report: Human review queue generated: 5000 rows written to C:\Users\mayur\OneDrive\Desktop\WasteVision\data\manifests\human_review_queue.csv
+[2026-12-07 10:01:05] INFO wastevision: Quality checks and human review queue complete.

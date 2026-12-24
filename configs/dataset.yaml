@@ -1,0 +1,24 @@
+# Read-only source dataset and workspace output paths
+source:
+  dataset_root: "C:/Users/mayur/Downloads/Waste Data set-20261121T125942Z-1-001/Waste Data set/WasteVision_Final_Dataset"
+  pass1_reports_root: "C:/Users/mayur/Downloads/Waste Data set-20261121T125942Z-1-001/Waste Data set/WasteVision_Output"
+  pass2_reports_root: "C:/Users/mayur/Downloads/Waste Data set-20261121T125942Z-1-001/Waste Data set/WasteVision_Recovery"
+  supported_image_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".bmp"
+    - ".webp"
+  # Directory names excluded from source-image discovery (e.g., generated visual previews)
+  excluded_dir_names:
+    - "Visual_Bounded_Images"
+    - "Reports"
+    - "__pycache__"
+    - ".venv"
+
+outputs:
+  manifests_dir: "data/manifests"
+  data_reports_dir: "data/reports"
+  prepared_dir: "data/prepared"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"

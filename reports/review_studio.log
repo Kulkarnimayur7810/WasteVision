@@ -1,0 +1,7 @@
+[2026-12-07 10:21:45] INFO wastevision.review_store: Prioritized review queue built: 4599 rows across tiers {'1_trash': 453, '2_battery': 756, '3_medical': 1565, '4_biological': 699, '5_small_objects': 256, '7_suspiciously_large_polygons': 189, '8_cross_class_duplicates': 492, '9_random_remaining_classes': 189}
+[2026-12-07 10:22:29] INFO wastevision.review_store: Prioritized review queue built: 4754 rows across tiers {'1_trash': 453, '2_battery': 756, '3_medical': 1565, '4_biological': 699, '5_small_objects': 256, '6_overlapping_objects': 169, '7_suspiciously_large_polygons': 183, '8_cross_class_duplicates': 489, '9_random_remaining_classes': 184}
+[2026-12-07 10:29:37] INFO wastevision.review_server: WasteVision Review Studio running at http://127.0.0.1:8765/ (4754 queue items)
+[2026-12-07 10:38:10] INFO wastevision.review_store: Prioritized review queue built: 4754 unique images
+[2026-12-07 10:40:36] INFO wastevision.review_server: WasteVision Review Studio running at http://127.0.0.1:8765/ (4754 unique queue images)
+[2026-12-08 12:35:48] INFO wastevision.review_server: WasteVision Review Studio running at http://127.0.0.1:8766/ (4754 unique queue images)
+[2026-12-08 13:25:23] INFO wastevision.review_server: WasteVision Review Studio running at http://127.0.0.1:8765/ (4754 unique queue images)

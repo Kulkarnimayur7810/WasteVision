@@ -1,0 +1,2 @@
+[2026-12-07 10:01:30] INFO wastevision.dataset_splitter: Split summary: human_verified=0 (sufficient=False), pseudo_candidates=13004 (cross_split_leaks=0), unlabelled=4608
+[2026-12-07 10:01:30] INFO wastevision: Split status: sufficient_for_eval=False | warning=Human-verified dataset is INSUFFICIENT for valid validation/test benchmarking.

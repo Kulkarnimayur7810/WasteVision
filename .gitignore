@@ -1,0 +1,119 @@
+# ================================
+# Python virtual environments
+# ================================
+venv/
+.venv/
+env/
+ENV/
+venv.*/
+.python-version
+
+# ================================
+# Dataset files
+# ================================
+data/
+datasets/
+dataset/
+raw_data/
+processed_data/
+annotations/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.parquet
+*.tfrecord
+*.tfrecord.*
+*.lmdb
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+
+# ================================
+# Model weights & checkpoints
+# ================================
+weights/
+checkpoints/
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.tflite
+*.pb
+*.h5
+*.hdf5
+*.keras
+*.safetensors
+*.ckpt
+*.bin
+*.mlmodel
+
+# ================================
+# Training runs & experiment logs
+# ================================
+runs/
+logs/
+outputs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+tb_logs/
+events.out.tfevents*
+
+# ================================
+# Cache files
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.cache/
+*.cache
+.ipynb_checkpoints/
+
+# ================================
+# Environment secrets
+# ================================
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*credentials*.json
+
+# ================================
+# Temporary & OS files
+# ================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

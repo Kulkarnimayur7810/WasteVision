@@ -1,0 +1,4 @@
+[2026-12-07 10:52:35] INFO wastevision.trainer: Dry-run passed: device=cuda:0, batch=1, imgsz=640, train=6914, val=1481
+[2026-12-07 12:04:48] INFO wastevision.trainer: Training completed (2 epochs). Best checkpoint: C:\Users\mayur\OneDrive\Desktop\WasteVision\runs\pseudo_pass_yolo26n_seg\yolo26n_seg_pseudo_pass_baseline_20261207_052718Z\weights\best.pt
+[2026-12-10 00:15:04] INFO wastevision.trainer: Dry-run passed: device=cuda:0, batch=1, imgsz=640, train=6914, val=1481
+[2026-12-24 01:52:52] INFO wastevision.trainer: Training completed (5 epochs). Best checkpoint: C:\Users\mayur\OneDrive\Desktop\WasteVision\runs\pseudo_pass_yolo26n_seg\yolo26n_seg_pseudo_pass_baseline_20261223_181659Z\weights\best.pt

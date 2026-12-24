@@ -1,0 +1,45 @@
+# Single source of truth for WasteVision 12 waste categories
+nc: 12
+
+classes:
+  - id: 0
+    name: Battery
+    folder: Battery
+  - id: 1
+    name: Biological
+    folder: Biological
+  - id: 2
+    name: Cardboard
+    folder: Cardboard
+  - id: 3
+    name: Clothes
+    folder: Clothes
+  - id: 4
+    name: Electronic_Waste
+    folder: Electronic_Waste
+  - id: 5
+    name: Glass
+    folder: Glass
+  - id: 6
+    name: Medical
+    folder: Medical
+  - id: 7
+    name: Metal
+    folder: Metal
+  - id: 8
+    name: Paper
+    folder: Paper
+  - id: 9
+    name: Plastic
+    folder: Plastic
+  - id: 10
+    name: Shoes
+    folder: Shoes
+  - id: 11
+    name: Trash
+    folder: Trash
+
+priority_classes:
+  - Trash
+  - Battery
+  - Medical

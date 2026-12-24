@@ -1,0 +1,5 @@
+[2026-12-07 01:09:47] INFO wastevision: Starting read-only dataset audit against: C:/Users/mayur/Downloads/Waste Data set-20261121T125942Z-1-001/Waste Data set/WasteVision_Final_Dataset
+[2026-12-07 01:09:51] INFO wastevision.inventory: Inventory complete: 18064 source images (13456 annotated, 4608 unlabelled, 0 orphans, 13456 skipped previews)
+[2026-12-07 10:00:15] INFO wastevision.image_validator: Image validation complete: 18060 readable, 4 unreadable, 501 non-RGB modes
+[2026-12-07 10:00:28] INFO wastevision.duplicate_detector: Duplicate analysis: 141 exact groups (149 extra), 473 unified clusters (1427 total images, 62 cross-class)
+[2026-12-07 10:00:28] INFO wastevision: Audit finished: 18064 images, 18060 readable, 141 exact dup groups, 473 unified dup clusters

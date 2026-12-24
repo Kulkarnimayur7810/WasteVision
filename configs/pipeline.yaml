@@ -1,0 +1,68 @@
+# WasteVision Phase 2 Dataset Engineering Pipeline Configuration
+random_seed: 42
+
+image_validation:
+  supported_formats:
+    - "JPEG"
+    - "PNG"
+    - "BMP"
+    - "WEBP"
+  min_width: 32
+  min_height: 32
+  low_res_min_side: 320
+  dark_brightness_threshold: 25.0
+  bright_brightness_threshold: 235.0
+  blur_laplacian_threshold: 30.0
+  thumb_max_side: 256
+  checkpoint_interval: 500
+
+duplicates:
+  dhash_size: 8
+  near_dup_hamming_threshold: 4
+
+annotation_validation:
+  min_polygon_points: 3
+  coord_min: 0.0
+  coord_max: 1.0
+  coord_tolerance: 1.0e-6
+  min_mask_area_px: 20.0
+  min_mask_area_ratio: 0.0005
+  max_mask_area_ratio: 0.90
+  max_bbox_area_ratio: 0.92
+  overlap_iou_review_threshold: 0.65
+  duplicate_anno_iou_threshold: 0.90
+  mixed_class_instance_review_threshold: 4
+
+small_object_analysis:
+  reference_imgsz: 640
+  # Thresholds on projected bounding-box area at reference_imgsz (COCO-style pixel area)
+  # Note: pixel thresholds are NOT physical centimeter measurements without camera calibration.
+  pixel_area_small_max_640: 1024    # < 32x32 px at 640px longest side
+  pixel_area_medium_max_640: 9216   # < 96x96 px at 640px longest side
+  # Relative image-area percentage thresholds
+  rel_area_pct_small_max: 1.0
+  rel_area_pct_medium_max: 5.0
+
+human_review:
+  random_samples_per_class: 25
+  max_queue_rows: 5000
+
+splitting:
+  ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  # Minimum human-verified images per class required before val/test evaluation splits are considered sufficient
+  min_verified_per_class_val: 10
+  min_verified_per_class_test: 10
+  preferred_verified_per_class_val: 25
+  preferred_verified_per_class_test: 25
+  min_verified_total_for_eval: 120
+  allow_pseudo_train_candidate_split: true
+
+export:
+  yolo_task: "segment"
+  normalize_to_rgb: true
+  copy_mode: "copy"   # "copy" or "hardlink"
+  export_pass_only_for_pseudo_train: true
+  include_review_in_pseudo_train: false

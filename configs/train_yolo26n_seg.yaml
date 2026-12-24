@@ -1,0 +1,33 @@
+# Conservative initial YOLO26n-seg training configuration for NVIDIA RTX 3050 Laptop GPU (4 GB VRAM)
+experiment_name: "yolo26n_seg_pseudo_pass_baseline"
+label_provenance: "AI_PSEUDO_LABELS_PASS_ONLY_NOT_HUMAN_VERIFIED"
+
+model:
+  weights: "yolo26n-seg.pt"       # Ultralytics YOLO26 Nano Instance Segmentation
+  offline_arch_yaml: "yolo26n-seg.yaml"
+  pretrained: true
+
+data:
+  dataset_yaml: "data/prepared/pseudo_pass_yolo26_seg/dataset.yaml"
+
+training:
+  task: "segment"
+  epochs: 50
+  patience: 15
+  imgsz: 640
+  batch: 1                        # Conservative starting batch size for 4 GB VRAM
+  workers: 0                      # Windows-safe DataLoader setting
+  device: "cuda:0"                # Uses CUDA GPU when available
+  amp: true                       # Mixed precision (FP16) for lower VRAM usage
+  cache: false                    # Disabled to avoid high RAM/VRAM overhead
+  seed: 42
+  deterministic: true
+  lr0: 0.01
+  optimizer: "auto"
+  close_mosaic: 10
+  plots: true
+  save_period: -1
+
+outputs:
+  runs_dir: "runs/pseudo_pass_yolo26n_seg"
+  reports_dir: "reports/experiments"
